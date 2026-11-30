@@ -1,0 +1,35 @@
+port=22
+port=22
+port=22
+port=22
+port=2222
+port=2222
+port=2222
+port=2222
+port=2222
+port=2222
+port=2222
+port=2222
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.ex
+.\.venv\Scripts\python.exe agent.py
+http://localhost:5000
+http://localhost:5000
+http://localhost:5000
+http://localhost:5000
+http://localhost:5000
+http://localhost:5000
+http://localhost:5000
+.\.venv\Scripts\python.exe ag
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+.\.venv\Scripts\python.exe agent.py
+FILES = ["/etc/ssh/sshd_config.txt", "/etc/passwd", "/etc/sudoers"]
+
